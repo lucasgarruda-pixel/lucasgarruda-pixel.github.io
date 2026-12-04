@@ -73,7 +73,7 @@ p { font-size: 14px; margin-bottom: 8px; text-align: justify; }
       <h1>Lucas Gabriel Oliveira de Arruda</h1>
       <div class="contato">
         <p>Endereço: Rio dos Cedros, Bairro Cruzeiro, Rua Rondônia, 35</p>
-        <p>Email: lucasgabrieloliveiradearruda@gmail.com</p>
+        <p>Email : lucasgabrieloliveiradearruda@gmail.com</p>
         <p>Telefone: (+55) 4799965-2636</p>
       </div>
     </header>
